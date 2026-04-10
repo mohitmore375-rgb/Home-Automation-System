@@ -1,0 +1,10 @@
+This is a professional touch for GitHub. 
+It tells anyone downloading your project exactly which Python libraries to install.
+
+"paho-mqtt==1.6.1"
+
+Pro Tip for your Pi
+Before running these, make sure the Mosquitto broker is installed and enabled on your Raspberry Pi. You can do this by running:
+
+
+" sudo apt update && sudo apt install mosquitto mosquitto-clients -y "
